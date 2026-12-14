@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<meta name="color-scheme" content="light">
+<title>2048 Merge Prime - Free 2048 Puzzle in Arabic and English</title>
+<meta name="description" content="2048 Merge Prime: a polished 2048 puzzle with Classic, Time Attack, Limited Moves, Levels and a Daily Challenge. Arabic and English, works offline.">
+<meta name="theme-color" content="#eee4da" id="metaTheme">
+<meta property="og:type" content="website"><meta property="og:title" content="2048 Merge Prime"><meta property="og:description" content="Slide, merge and reach 2048. Daily challenge, themes and more. Arabic and English."><meta property="og:image" content="icons/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icons/icon-192.png"><link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="stylesheet" href="css/style.css">
+</head><body>
+<div id="app">
+ <section class="scr" id="sHome"></section>
+ <section class="scr" id="sModes"></section>
+ <section class="scr" id="sLevels"></section>
+ <section class="scr" id="sThemes"></section>
+ <section class="scr" id="sStats"></section>
+ <section class="scr" id="sSet"></section>
+ <section class="scr" id="sInfo"></section>
+ <section class="scr" id="sGame">
+  <div class="gtop"><button class="ibtn" id="gHome"></button><div class="gtitle" id="gTitle"></div><button class="ibtn" id="gRestart"></button></div>
+  <div class="hud"><div class="box" id="bx1"><span id="l1"></span><b id="v1">0</b></div><div class="box" id="bx2"><span id="l2"></span><b id="v2">0</b></div><div class="box" id="bx3"><span id="l3"></span><b id="v3">0</b></div></div>
+  <div id="play"><div id="board" role="grid"><div id="cells"></div><canvas id="fx"></canvas></div></div>
+  <div class="boost"><button class="bb" id="bUndo"></button><button class="bb" id="bShuf"></button><button class="bb" id="bRem"></button></div>
+  <div id="adph" class="hide">Ad</div>
+ </section>
+</div>
+<div class="ov" id="ovLang"><div class="gate"><div class="logo" id="gLogo"></div><div class="brand" id="gBrand"></div>
+ <div class="dlg"><p style="font-weight:800">Choose your language · اختار اللغة</p><div class="seg"><button data-lg="ar">العربية</button><button data-lg="en">English</button></div><button class="btn" id="bLangGo"></button></div></div></div>
+<div class="ov" id="ovDlg"><div class="dlg"><h2 id="dTitle"></h2><div class="body" id="dBody"></div><div class="btns" id="dBtns"></div></div></div>
+<div class="ov" id="ovAd"><div class="dlg"><h2></h2><p class="body"></p><div class="cnt">3</div><button class="btn"></button></div></div>
+<canvas id="cfx" aria-hidden="true"></canvas><div id="toast" role="status"></div><div id="live" class="hide" aria-live="polite"></div>
+<script type="module" src="js/main.js"></script>
+<script src="ads.bundle.js"></script></body></html>

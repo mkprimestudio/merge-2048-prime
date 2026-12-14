@@ -1,0 +1,15 @@
+{
+	"appId": "com.mkprimestudio.merge2048",
+	"appName": "2048 Merge Prime",
+	"webDir": "www",
+	"backgroundColor": "#faf8ef",
+	"android": {
+		"allowMixedContent": false
+	},
+	"plugins": {
+		"SystemBars": {
+			"style": "LIGHT",
+			"insetsHandling": "css"
+		}
+	}
+}

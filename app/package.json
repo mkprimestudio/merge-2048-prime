@@ -1,0 +1,1 @@
+{"name":"merge-2048","version":"1.0.0","private":true,"scripts":{"bundle":"esbuild src/ads.js --bundle --minify --format=iife --outfile=www/ads.bundle.js"},"dependencies":{"@capacitor-community/admob":"^8.5.1","@capacitor/android":"^8.3.7","@capacitor/cli":"^8.3.7","@capacitor/core":"^8.3.7","esbuild":"^0.28.2"}}

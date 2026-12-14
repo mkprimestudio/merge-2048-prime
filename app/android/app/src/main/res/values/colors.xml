@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand colours. splash_bg is the launch background, app_bg matches the game's cream so the
+         window behind the WebView never flashes white or dark. -->
+    <color name="splash_bg">#8F1B44</color>
+    <color name="app_bg">#FAF8EF</color>
+</resources>
